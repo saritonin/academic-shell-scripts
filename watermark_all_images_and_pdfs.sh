@@ -1,5 +1,8 @@
 #!/bin/bash
 
+########## THIS SCRIPT IS DEPRECATED AS OF 2026-12-19 ###########
+########## USE combine_student_pdfs.py INSTEAD ##################
+
 # Check for correct number of arguments
 if [ "$#" -ne 1 ]; then
     echo "Usage: $0 <folder_path>"
